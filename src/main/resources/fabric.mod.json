@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "randomevents",
+  "version": "${version}",
+  "name": "Random Events",
+  "description": "我的世界随机事件：定时触发宝藏空投、天降横财、史莱姆雨、失重派对、尸潮等 12 种随机事件，支持配置与指令。",
+  "authors": ["WorkBuddy"],
+  "license": "MIT",
+  "icon": "assets/randomevents/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.randomevents.RandomEventsMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
